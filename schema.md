@@ -10,3 +10,4 @@ Database Schema
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+* index on username, email, password_digest, and session_token
