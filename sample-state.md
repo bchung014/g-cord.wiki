@@ -1,4 +1,7 @@
 # Sample State
+
+Guess the theme :^)
+
 ```
 {
   entities {
@@ -26,14 +29,14 @@
     servers {
       1: {
         id: 1,
-        name: "fresno",
+        name: "thebay",
         adminId: 1,
         userIds: [1, 2],
         channelIds: [1, 2]
       },
       2: {
         id: 2,
-        name: "oakland",
+        name: "o-town",
         adminId: 2,
         userIds: [3],
         channelIds: [3, 4]
