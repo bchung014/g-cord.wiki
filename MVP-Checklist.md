@@ -1,3 +1,5 @@
+# MVP Checklist
+
 Dischord is a Discord clone that will allow users to interact in realtime chatrooms. Features will include multiple chatrooms, private chatrooms, moderators, and reactions.
 
 ### 1. Hosting on Heroku
