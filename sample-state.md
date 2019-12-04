@@ -4,7 +4,7 @@ Guess the theme :^)
 
 ```
 {
-  entities {
+  entities: {
     users {
       1: {
         id: 1,
@@ -26,7 +26,7 @@ Guess the theme :^)
       }
     },
 
-    servers {
+    servers: {
       1: {
         id: 1,
         name: "thebay",
@@ -43,7 +43,7 @@ Guess the theme :^)
       }
     },
 
-    channels {
+    channels: {
       1: {
         id: 1,
         name: "#general",
