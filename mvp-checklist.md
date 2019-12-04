@@ -17,7 +17,7 @@ Dischord is a Discord clone that allows users to interact in realtime chatrooms.
 * Users will be able to freely move from channel to channel
 ### 4. Live Chat (2 days)
 * Users of a channel can communicate in real time
-* BONUS: A user can be like a chat message
+* BONUS: A user can like a chat message
 ### 5. Direct Messaging via private servers (1 day)
 * Users can direct message each other via a private server
 ### 6. Hosting on Heroku
