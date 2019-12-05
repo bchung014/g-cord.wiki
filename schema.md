@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## `users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -11,7 +11,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## servers
+## `servers`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -21,7 +21,7 @@
 | updated_at  | datetime  | not null                       |
 
 * consider uniqueness such that a user can't make same named server?
-## server_memberships
+## `server_memberships`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -30,7 +30,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## channels
+## `channels`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -39,7 +39,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## messages
+## `messages`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -49,7 +49,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## direct_messages
+## `direct_messages`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
