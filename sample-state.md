@@ -9,20 +9,17 @@ Guess the theme :^)
       1: {
         id: 1,
         username: "fatlip",  
-        serverMemberships: [1],
-        messageIds: [1]
+        serverMemberships: [1]
       },
       2: {
         id: 2,
         username: "macdre",  
-        serverMemberships: [1],
-        messageIds: [2, 3]
+        serverMemberships: [1]
       },
       3: {
         id: 3,
         username: "e-40",  
-        serverMemberships: [2],
-        messageIds: [4]
+        serverMemberships: [2]
       }
     },
 
