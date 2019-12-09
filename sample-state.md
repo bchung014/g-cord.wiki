@@ -97,7 +97,7 @@
   },
 
   errors: {
-    login: ["Invalid credentials"],
+    session: ["Invalid credentials"]
   },
 
   session: {
