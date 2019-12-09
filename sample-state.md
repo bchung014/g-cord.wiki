@@ -101,7 +101,7 @@
   },
 
   session: {
-    currentUserId: 1
+    currentUser: { id: 1 }
   }
 
   ui: {
