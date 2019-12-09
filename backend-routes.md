@@ -30,5 +30,3 @@
 * `POST /api/:user_id/direct_messages` - creates a new direct message
 * `PATCH /api/:user_id/direct_messages/:direct_message_id` - edit an existing direct message
 * `DELETE /api/:user_id/direct_messages/:direct_message_id` - delete an existing direct message
-
-** seriously considering making direct messages a subset of channels instead of its own entity
