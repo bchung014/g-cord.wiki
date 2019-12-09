@@ -17,6 +17,7 @@
 | id          | integer   | not null, primary key          |
 | name        | string    | not null                       |
 | admin_id    | integer   | not null, indexed, foreign key |
+| invite_code | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -58,5 +59,3 @@
 | author_id    | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
-* potentially consider making DMs a subset of channel messages via a private channel
-
