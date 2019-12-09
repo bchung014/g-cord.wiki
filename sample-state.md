@@ -1,7 +1,5 @@
 # Sample State
 
-Guess the theme :^)
-
 ```
 {
   entities: {
@@ -9,17 +7,20 @@ Guess the theme :^)
       1: {
         id: 1,
         username: "fatlip",  
-        serverMemberships: [1]
+        serverMemberships: [1],
+        adminedServerIds: [1] 
       },
       2: {
         id: 2,
         username: "macdre",  
-        serverMemberships: [1]
+        serverMemberships: [1],
+        adminedServerIds: []
       },
       3: {
         id: 3,
         username: "e-40",  
-        serverMemberships: [2]
+        serverMemberships: [2],
+        adminedServerIds: []
       }
     },
 
