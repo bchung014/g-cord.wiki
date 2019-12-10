@@ -97,11 +97,11 @@
   },
 
   errors: {
-    session: ["Invalid credentials"]
+    session: ["Invalid credentials", "Password is too short", "Username cannot be blank", ... etc.]
   },
 
   session: {
-    currentUser: { id: 1 }
+    currentUserId: 1
   }
 
   ui: {
