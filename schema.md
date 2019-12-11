@@ -21,7 +21,6 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* consider uniqueness such that a user can't make same named server?
 ## `server_memberships`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
