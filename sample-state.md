@@ -97,7 +97,10 @@
   },
 
   errors: {
-    session: ["Invalid credentials", "Password is too short", "Username cannot be blank", ... etc.]
+    session: {
+      email: 'Email can't be blank',
+      username: 'Username can't be blank'
+    }
   },
 
   session: {
