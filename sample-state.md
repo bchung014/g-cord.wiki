@@ -28,16 +28,18 @@
       1: {
         id: 1,
         name: "thebay",
-        adminId: 1,
-        userIds: [1, 2],
-        channelIds: [1, 2]
+        admin_id: 1,
+        invite_code: 'xfw12c',
+        channels: [1, 2],
+        members: [1, 2]
       },
       2: {
         id: 2,
         name: "o-town",
-        adminId: 2,
-        userIds: [3],
-        channelIds: [3, 4]
+        admin_id: 2,
+        invite_code: 'f1223c',
+        channels: [3, 4],
+        members: [3]
       }
     },
 
